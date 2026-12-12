@@ -1,0 +1,6 @@
+Crossing_ID,Latitude,Longitude,Nearest_Waterway,Road_ID,OSM_Way_ID,Structure_Status
+C01,27.78688,85.89935,भोटे कोशी,R044,"[671950905, 942708593, 1125531027]",Mapped bridge - verify physically
+C02,27.79183,85.89809,Unnamed stream,"R067, R084",942708582; 942708582,Unverified crossing - inspect imagery
+C03,27.79419,85.88232,Damar Khola,"R049, R070","[942674897, 341346885]; [344461152, 942674897, 942674898]",Unverified crossing - inspect imagery
+C04,27.79905,85.88906,Damar Khola,"R051, R061",906021775; 906021775,Unverified crossing - inspect imagery
+C05,27.80192,85.89306,Khagdal Khola,R001,"[334578672, 911731045, 1431989838]",Mapped bridge - verify physically

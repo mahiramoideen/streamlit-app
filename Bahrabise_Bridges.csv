@@ -1,0 +1,3 @@
+Infrastructure_ID,Infrastructure_Type,Road,Waterway,Waterway_Type,Distance_to_Waterway_m,OSM_Bridge_Tag,Verification_Status
+B1,Bridge,Arniko Highway,Khagdal Khola,Stream,0,yes,GIS intersection - field verification pending
+B2,Bridge,Arniko Highway,Bhote Koshi,River,0,yes,GIS intersection - field verification pending
